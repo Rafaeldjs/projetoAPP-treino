@@ -1,7 +1,7 @@
 ## 🧩 Funcionalidades
 
 ### ✅ Funcionalidades principais
-- Cadastro de exercícios
+- Cadastro de exercicios 
 - Organização de treinos por dia da semana
 - Registro de séries, repetições e cargas
 - Histórico de treinos
