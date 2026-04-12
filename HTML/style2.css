@@ -1,0 +1,89 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   FUNDO DA PÁGINA TREINOS
+========================= */
+.pagina-treinos {
+  min-height: 100vh;
+
+  /* Gradiente escuro + imagem da logo */
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0.85)
+    ),
+    url("img/logo-bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #ffffff;
+}
+
+/* =========================
+   CONTAINER CENTRAL
+========================= */
+.container {
+  text-align: center;
+   left: 50%;
+  bottom: 180px;              /* 👈 move para baixo */
+  transform: translateX(-50%);
+}
+
+/* =========================
+   DIAS DA SEMANA
+========================= */
+.dias {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   LINKS (BOTÕES)
+========================= */
+.dias a {
+  text-decoration: none;
+
+  padding: 14px 30px;
+  font-size: 18px;
+  font-weight: bold;
+
+  color: #0b1a0b;
+
+  background: linear-gradient(
+    90deg,
+    #39ff14,
+    #00c853
+  );
+
+  border-radius: 40px;
+
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.6);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* =========================
+   EFEITO HOVER
+========================= */
+.dias a:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(57, 255, 20, 0.9);
+}
