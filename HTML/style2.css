@@ -17,8 +17,8 @@
   /* Gradiente escuro + imagem da logo */
   background:
     linear-gradient(
-      rgba(0, 0, 0, 0.75),
-      rgba(0, 0, 0, 0.85)
+      rgba(0, 0, 0, 0.10),
+      rgba(0, 0, 0, 0.10)
     ),
     url("img/logo-bg.png");
 
@@ -31,16 +31,6 @@
   align-items: center;
 
   color: #ffffff;
-}
-
-/* =========================
-   CONTAINER CENTRAL
-========================= */
-.container {
-  text-align: center;
-   left: 50%;
-  bottom: 180px;              /* 👈 move para baixo */
-  transform: translateX(-50%);
 }
 
 /* =========================
@@ -58,10 +48,10 @@
 ========================= */
 .dias a {
   text-decoration: none;
-
-  padding: 14px 30px;
+  padding: 8px 30px;
   font-size: 18px;
   font-weight: bold;
+  margin-top: 500px; /* empurra pra baixo */
 
   color: #0b1a0b;
 
